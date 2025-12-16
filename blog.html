@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+
+<html class="light" lang="ru"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>HomeSolver Blog</title>
+<!-- Fonts -->
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Noto+Sans:wght@400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<!-- Tailwind CSS -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<!-- Theme Config -->
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#137fec",
+                        "background-light": "#f6f7f8",
+                        "background-dark": "#101922",
+                    },
+                    fontFamily: {
+                        "display": ["Newsreader", "serif"],
+                        "sans": ["Noto Sans", "sans-serif"],
+                    },
+                    borderRadius: {"DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px"},
+                },
+            },
+        }
+    </script>
+</head>
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 transition-colors duration-200">
+<!-- Header -->
+<header class="sticky top-0 z-50 w-full border-b border-slate-200 dark:border-slate-800 bg-background-light/95 dark:bg-background-dark/95 backdrop-blur-sm">
+<div class="flex h-16 items-center justify-between px-4 md:px-10 max-w-7xl mx-auto">
+<div class="flex items-center gap-4">
+<div class="size-8 text-primary">
+<!-- Logo SVG -->
+<svg class="w-full h-full" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+<path d="M39.5563 34.1455V13.8546C39.5563 15.708 36.8773 17.3437 32.7927 18.3189C30.2914 18.916 27.263 19.2655 24 19.2655C20.737 19.2655 17.7086 18.916 15.2073 18.3189C11.1227 17.3437 8.44365 15.708 8.44365 13.8546V34.1455C8.44365 35.9988 11.1227 37.6346 15.2073 38.6098C17.7086 39.2069 20.737 39.5564 24 39.5564C27.263 39.5564 30.2914 39.2069 32.7927 38.6098C36.8773 37.6346 39.5563 35.9988 39.5563 34.1455Z" fill="currentColor"></path>
+<path clip-rule="evenodd" d="M10.4485 13.8519C10.4749 13.9271 10.6203 14.246 11.379 14.7361C12.298 15.3298 13.7492 15.9145 15.6717 16.3735C18.0007 16.9296 20.8712 17.2655 24 17.2655C27.1288 17.2655 29.9993 16.9296 32.3283 16.3735C34.2508 15.9145 35.702 15.3298 36.621 14.7361C37.3796 14.246 37.5251 13.9271 37.5515 13.8519C37.5287 13.7876 37.4333 13.5973 37.0635 13.2931C36.5266 12.8516 35.6288 12.3647 34.343 11.9175C31.79 11.0295 28.1333 10.4437 24 10.4437C19.8667 10.4437 16.2099 11.0295 13.657 11.9175C12.3712 12.3647 11.4734 12.8516 10.9365 13.2931C10.5667 13.5973 10.4713 13.7876 10.4485 13.8519ZM37.5563 18.7877C36.3176 19.3925 34.8502 19.8839 33.2571 20.2642C30.5836 20.9025 27.3973 21.2655 24 21.2655C20.6027 21.2655 17.4164 20.9025 14.7429 20.2642C13.1498 19.8839 11.6824 19.3925 10.4436 18.7877V34.1275C10.4515 34.1545 10.5427 34.4867 11.379 35.027C12.298 35.6207 13.7492 36.2054 15.6717 36.6644C18.0007 37.2205 20.8712 37.5564 24 37.5564C27.1288 37.5564 29.9993 37.2205 32.3283 36.6644C34.2508 36.2054 35.702 35.6207 36.621 35.027C37.4573 34.4867 37.5485 34.1546 37.5563 34.1275V18.7877ZM41.5563 13.8546V34.1455C41.5563 36.1078 40.158 37.5042 38.7915 38.3869C37.3498 39.3182 35.4192 40.0389 33.2571 40.5551C30.5836 41.1934 27.3973 41.5564 24 41.5564C20.6027 41.5564 17.4164 41.1934 14.7429 40.5551C12.5808 40.0389 10.6502 39.3182 9.20848 38.3869C7.84205 37.5042 6.44365 36.1078 6.44365 34.1455L6.44365 13.8546C6.44365 12.2684 7.37223 11.0454 8.39581 10.2036C9.43325 9.3505 10.8137 8.67141 12.343 8.13948C15.4203 7.06909 19.5418 6.44366 24 6.44366C28.4582 6.44366 32.5797 7.06909 35.657 8.13948C37.1863 8.67141 38.5667 9.3505 39.6042 10.2036C40.6278 11.0454 41.5563 12.2684 41.5563 13.8546Z" fill="currentColor" fill-rule="evenodd"></path>
+</svg>
+</div>
+<h2 class="text-lg font-bold leading-tight tracking-[-0.015em] text-slate-900 dark:text-white">HomeSolver</h2>
+</div>
+<nav class="hidden md:flex items-center gap-9">
+<a class="text-sm font-medium leading-normal text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#">Услуги</a>
+<a class="text-sm font-medium leading-normal text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#">Цены</a>
+<a class="text-sm font-medium leading-normal text-slate-600 dark:text-slate-300 hover:text-primary transition-colors" href="#">О нас</a>
+<a class="text-sm font-medium leading-normal text-primary font-bold" href="#">Блог</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="flex h-10 items-center justify-center rounded-lg bg-primary px-4 text-sm font-bold text-white shadow-lg shadow-primary/30 transition hover:bg-blue-600">
+<span class="truncate">Связаться с нами</span>
+</button>
+</div>
+</div>
+</header>
+<main class="flex-grow flex flex-col">
+<!-- Hero Section -->
+<section class="w-full py-8 md:py-12">
+<div class="max-w-7xl mx-auto px-4 md:px-10">
+<div class="@container">
+<div class="flex flex-col gap-6 rounded-2xl bg-white dark:bg-slate-800 p-6 shadow-sm md:flex-row md:items-center md:gap-10 md:p-8">
+<div class="w-full md:w-1/2 overflow-hidden rounded-xl">
+<div class="aspect-video w-full bg-cover bg-center transition hover:scale-105 duration-700" data-alt="Modern apartment building in Yerevan downtown under sunlight" style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuB5UAd6cxaWXwzOoLBqCd4CRjrSofHj6KAav0G6dOSJdYFsCzAlNJqjOTQeeb_c5B0b7EG9Lj7OM1NacwG2iqKxeNLM9V5DoE4hUs8IgxCRQ0U7ksVtNfNPOoLaeGDRahxYP8rOcUHZ5kyFvpADaDqQQBuinidSUQE-HynwDxvb5h0JvZrVD6kPAWK3euK8DPPHpJTOnFZ88NuIQuhtRz_qQrEhQaFICfU_0S-eMLJuWjrUW705WpV1AMBu6Q0pdEKv5WDmVDqhurk");'>
+</div>
+</div>
+<div class="flex flex-col gap-6 md:w-1/2">
+<div class="flex flex-col gap-3">
+<span class="w-fit rounded-full bg-blue-100 dark:bg-blue-900 px-3 py-1 text-xs font-bold text-primary uppercase tracking-wide">Главное сегодня</span>
+<h1 class="text-3xl font-black leading-tight tracking-tight md:text-4xl lg:text-5xl dark:text-white">
+                                    Рынок недвижимости Еревана: Тренды 2024
+                                </h1>
+<p class="text-base font-normal leading-relaxed text-slate-600 dark:text-slate-300 md:text-lg">
+                                    Полный гид по изменениям цен и новым застройкам в столице Армении. Узнайте, где выгоднее всего покупать квартиру в этом году для инвестиций и жизни.
+                                </p>
+</div>
+<div class="flex gap-4">
+<button class="flex h-12 min-w-[140px] items-center justify-center rounded-lg bg-primary px-6 text-base font-bold text-white shadow-lg shadow-primary/20 transition hover:bg-blue-600">
+                                    Читать статью
+                                </button>
+<button class="flex size-12 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 text-slate-500 dark:text-slate-400 hover:bg-slate-50 dark:hover:bg-slate-700">
+<span class="material-symbols-outlined">bookmark_add</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Search & Filters -->
+<section class="sticky top-16 z-40 bg-background-light/90 dark:bg-background-dark/90 backdrop-blur pb-4 pt-2">
+<div class="max-w-7xl mx-auto px-4 md:px-10 flex flex-col md:flex-row gap-4 items-center justify-between">
+<!-- Category Chips -->
+<div class="flex gap-2 overflow-x-auto pb-2 md:pb-0 no-scrollbar w-full md:w-auto mask-linear-fade">
+<button class="flex h-9 shrink-0 items-center justify-center rounded-full bg-primary px-5 text-sm font-medium text-white shadow-md shadow-primary/20 transition">
+                        Все
+                    </button>
+<button class="flex h-9 shrink-0 items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800 px-5 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition">
+                        Новости рынка
+                    </button>
+<button class="flex h-9 shrink-0 items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800 px-5 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition">
+                        Юридические советы
+                    </button>
+<button class="flex h-9 shrink-0 items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800 px-5 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition">
+                        Гиды по районам
+                    </button>
+<button class="flex h-9 shrink-0 items-center justify-center rounded-full bg-slate-200 dark:bg-slate-800 px-5 text-sm font-medium text-slate-700 dark:text-slate-300 hover:bg-slate-300 dark:hover:bg-slate-700 transition">
+                        Объявления
+                    </button>
+</div>
+<!-- Search Bar -->
+<div class="w-full md:w-[320px] relative">
+<div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3">
+<span class="material-symbols-outlined text-slate-400">search</span>
+</div>
+<input class="block w-full rounded-lg border-none bg-white dark:bg-slate-800 py-2.5 pl-10 pr-3 text-sm text-slate-900 dark:text-white placeholder:text-slate-400 focus:ring-2 focus:ring-primary shadow-sm" placeholder="Поиск статей..." type="text"/>
+</div>
+</div>
+</section>
+<!-- Content Grid -->
+<section class="py-8">
+<div class="max-w-7xl mx-auto px-4 md:px-10">
+<div class="flex items-center justify-between mb-8">
+<h2 class="text-3xl font-bold tracking-tight text-slate-900 dark:text-white">Последние публикации</h2>
+<div class="flex gap-2">
+<button class="flex h-8 w-8 items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 hover:bg-white dark:hover:bg-slate-800">
+<span class="material-symbols-outlined text-sm">view_module</span>
+</button>
+<button class="flex h-8 w-8 items-center justify-center rounded-full border border-slate-200 dark:border-slate-700 hover:bg-white dark:hover:bg-slate-800 text-slate-400">
+<span class="material-symbols-outlined text-sm">view_list</span>
+</button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- Article Card 1 -->
+<article class="group flex flex-col bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-sm hover:shadow-xl hover:shadow-slate-200/50 dark:hover:shadow-black/30 transition duration-300 border border-transparent hover:border-slate-200 dark:hover:border-slate-700">
+<div class="relative h-56 overflow-hidden">
+<div class="absolute top-4 left-4 z-10">
+<span class="inline-flex items-center rounded-md bg-white/90 dark:bg-black/80 px-2 py-1 text-xs font-bold text-primary backdrop-blur-sm">Юридические советы</span>
+</div>
+<div class="h-full w-full bg-cover bg-center transition duration-500 group-hover:scale-105" data-alt="Documents and keys on a wooden table symbolizing real estate transaction" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAtmER8_OxJPpB246BaVlntAQG1yueuqF4ql6ly_5CnDH5Kpr5pEY5zXtTL_yi9_uvdQAGxdzo6AUG4kFBsihaCDH-hjQjyFFWgk6bVAplz_rD7dl28-dq2iS57Xj21cR-B7rWGmerMKTwV-0roMHmUeq3BJkSbt9bLrQZimYa5YjdVXvKwcaIdeCihLj9RmBy9xrKu0h8Fljwmjc5XSlxbUR_BsxeR9p_JSKYcXxhB17BCOrmUCN9G8t59t4KHcMd4xI0DGP3sl-I');">
+</div>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span> 12 Мар, 2024</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">schedule</span> 5 мин</span>
+</div>
+<h3 class="text-xl font-bold leading-tight text-slate-900 dark:text-white mb-3 group-hover:text-primary transition-colors">
+                                Как оформить ипотеку в Армении нерезиденту: Пошаговая инструкция
+                            </h3>
+<p class="flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300 line-clamp-3">
+                                Разбираем все тонкости банковского законодательства, необходимые документы и подводные камни при покупке жилья в кредит для иностранных граждан.
+                            </p>
+<div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-700 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="h-8 w-8 rounded-full bg-slate-200 bg-cover bg-center" data-alt="Portrait of author Anna Petrosyan" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDoSZJJZipmlrTBeVFgKoXButynCFtLYPcBQ51mf-iQEKdCgcCav_meLj_agMd1Ui6752JE8qfMgWn2Hyo59wUkZeKqxIiG_ynNM4ODHIGAaLUTXheIjqznjhaQ0JWo2avoBnHo2Wep4AO8Izd0GL6fpYEIyEoATahjCFbK26Q1m_VjyzvvvFGKqvYEOIrytjdzVKtwZ2n05ys97AXTpGTNw8rlswE9D-vLh918RilALlgzLrhQVJuPHoajGEl7eun1se4Xut8_2Nk');"></div>
+<span class="text-xs font-semibold text-slate-700 dark:text-slate-300">Анна Петросян</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">arrow_forward</span>
+</div>
+</div>
+</article>
+<!-- Article Card 2 -->
+<article class="group flex flex-col bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-sm hover:shadow-xl hover:shadow-slate-200/50 dark:hover:shadow-black/30 transition duration-300 border border-transparent hover:border-slate-200 dark:hover:border-slate-700">
+<div class="relative h-56 overflow-hidden">
+<div class="absolute top-4 left-4 z-10">
+<span class="inline-flex items-center rounded-md bg-white/90 dark:bg-black/80 px-2 py-1 text-xs font-bold text-emerald-600 backdrop-blur-sm">Гиды по районам</span>
+</div>
+<div class="h-full w-full bg-cover bg-center transition duration-500 group-hover:scale-105" data-alt="View of Arabkir district streets in Yerevan with mount Ararat in background" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAjjCCWm7A4DN7MiP4kkaJFLARnIeCbq5d0KCW8ESP-eLyJVvFXhAgAfpg25_G1fdH6B5yGQOGFdEzf4r_6KF3MaEYA1-QS-W0uSwSYEqKiefgbTkxPi0nCqDl7nVkVEgZyvssyG-p6gnUQLDWp5VeJcE0hH1ccT0NqhEqq9e8isUCmiVGAm1O2ZUMtMmyQ_VnITl3qmAptJbGJk8ZP1XMsdFPmeGTWD0dkl-Hd4fCfLki-Ujc3XFlYMSFAZQ1IjTesQMI9jXJgqPw');">
+</div>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span> 10 Мар, 2024</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">schedule</span> 8 мин</span>
+</div>
+<h3 class="text-xl font-bold leading-tight text-slate-900 dark:text-white mb-3 group-hover:text-primary transition-colors">
+                                Арабкир или Кентрон? Где лучше жить семье с детьми
+                            </h3>
+<p class="flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300 line-clamp-3">
+                                Сравниваем два самых популярных района Еревана по критериям экологии, доступности школ, парков и стоимости квадратного метра.
+                            </p>
+<div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-700 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="h-8 w-8 rounded-full bg-slate-200 bg-cover bg-center" data-alt="Portrait of author Karen Sargsyan" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBedsfP5ZJHXBp7QkE4hIiT7gxtFnU3Zl5vX8AE7_rzHzCzgjtyYTVwXo9LY3IHurhsvV0i-p-fzgo8Yvp9oypDgkIEuE9bEv35hlXINB7dZ9Qhzo9aadJtTCrD-EEui3bYkRfJ_b4pzRRYvlr1OvYLgPwf3N7J4pQWVQ6TdTYxI1qyK7quFkeS9HA94QW-nSduaIrURsLNJJjvj_wpXYaR4k8Q6m9zJpdcAxPKqVqresruiTOf2gD5WAzAiydayxIGrViLqTHGWj8');"></div>
+<span class="text-xs font-semibold text-slate-700 dark:text-slate-300">Карен Саргсян</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">arrow_forward</span>
+</div>
+</div>
+</article>
+<!-- Article Card 3 -->
+<article class="group flex flex-col bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-sm hover:shadow-xl hover:shadow-slate-200/50 dark:hover:shadow-black/30 transition duration-300 border border-transparent hover:border-slate-200 dark:hover:border-slate-700">
+<div class="relative h-56 overflow-hidden">
+<div class="absolute top-4 left-4 z-10">
+<span class="inline-flex items-center rounded-md bg-white/90 dark:bg-black/80 px-2 py-1 text-xs font-bold text-indigo-600 backdrop-blur-sm">Новости рынка</span>
+</div>
+<div class="h-full w-full bg-cover bg-center transition duration-500 group-hover:scale-105" data-alt="Construction site of a new residential complex in Armenia" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBv1Urp9NQJY7XOXfqEAgmO6MvKvARRTk035SQ1qbNynIhjBbHFNKpZRT6YNnJcaSlAHsov5Sh2UzULdkXzDx5ckXLQd53oGo_ER9JYmxg0fgja-rDJD05af6VOqKMrw8bF-uvpfKLSMaYS-gdlTIyGBOrQtuDxS7C9-GXn30z8hpVn2e_jc5tM9mMHdRMfyvVYQmPh8a2MRcG91dWuCFtD4CHxPcX7B4wn5kreaGg-FGhVKo2ZjQqAuAazTeVbkWJjtKKVmz9EKfE');">
+</div>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span> 08 Мар, 2024</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">schedule</span> 3 мин</span>
+</div>
+<h3 class="text-xl font-bold leading-tight text-slate-900 dark:text-white mb-3 group-hover:text-primary transition-colors">
+                                Цены на аренду в Ереване стабилизировались: Отчет за Февраль
+                            </h3>
+<p class="flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300 line-clamp-3">
+                                Аналитика HomeSolver показывает снижение ажиотажного спроса и возвращение к сезонным показателям. Что это значит для арендодателей?
+                            </p>
+<div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-700 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="h-8 w-8 rounded-full bg-slate-200 flex items-center justify-center text-xs font-bold text-primary bg-blue-100">HS</div>
+<span class="text-xs font-semibold text-slate-700 dark:text-slate-300">Аналитика HS</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">arrow_forward</span>
+</div>
+</div>
+</article>
+<!-- Article Card 4 -->
+<article class="group flex flex-col bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-sm hover:shadow-xl hover:shadow-slate-200/50 dark:hover:shadow-black/30 transition duration-300 border border-transparent hover:border-slate-200 dark:hover:border-slate-700">
+<div class="relative h-56 overflow-hidden">
+<div class="absolute top-4 left-4 z-10">
+<span class="inline-flex items-center rounded-md bg-white/90 dark:bg-black/80 px-2 py-1 text-xs font-bold text-orange-600 backdrop-blur-sm">Интерьер</span>
+</div>
+<div class="h-full w-full bg-cover bg-center transition duration-500 group-hover:scale-105" data-alt="Minimalist living room interior design with beige tones" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBsswaGU-4L6JHGoHvQZaT2AIVZT1IG_pUr_Xfxp286rAA0mvbVRo5s9OJOfG1Cv1FNfS0kofl2pBmGwMy9PAOepVy2Irp6Ynr455AtQPn-T38DEhpxuTC1YbR-f1QBV_stpcxEuHpRhu9F6_cXEI752vTmR3aR46N_n7e6Mr5AK40LdaKGSPcA2skE6PDgGhnAKO_r2tV_lJ9Sf73mtStc1FW3MSBqnfyGGIIpoJFQrCUAHb4MLhkXPRAhITa5Ado1mpNHYjmnDHs');">
+</div>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span> 05 Мар, 2024</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">schedule</span> 6 мин</span>
+</div>
+<h3 class="text-xl font-bold leading-tight text-slate-900 dark:text-white mb-3 group-hover:text-primary transition-colors">
+                                5 трендов в дизайне интерьера армянских квартир
+                            </h3>
+<p class="flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300 line-clamp-3">
+                                От туфа в интерьере до умного дома: как современные ереванцы обустраивают свой быт, сочетая традиции и технологии.
+                            </p>
+<div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-700 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="h-8 w-8 rounded-full bg-slate-200 bg-cover bg-center" data-alt="Portrait of author Lilit Avagyan" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuAnOuqspTDrtShfzjEOVZmpunu5k_afz3l7WhJod0qptLBJekdH3Ko2DZWQ-QtQ6yD8DYESqAtjPdH4w4_6R-_xfczeCD1JS7rJNKeq4-OXDCAjhvsIQjKpX3WZgQ6yJUONK5QZvc2RcULTaWTsHJTgD5_2A-T_hg_dEumW9ZN1Mw5KkifMaeR7M0yoe-BRXf3Z7dKi_7zksTP7Ad40iGYBLbjygyLSQlELwYKagB4uedj-8109EvzhoXNmCtNEKPg-APMLfvC3Ybc');"></div>
+<span class="text-xs font-semibold text-slate-700 dark:text-slate-300">Лилит Авагян</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">arrow_forward</span>
+</div>
+</div>
+</article>
+<!-- Article Card 5 -->
+<article class="group flex flex-col bg-white dark:bg-slate-800 rounded-xl overflow-hidden shadow-sm hover:shadow-xl hover:shadow-slate-200/50 dark:hover:shadow-black/30 transition duration-300 border border-transparent hover:border-slate-200 dark:hover:border-slate-700">
+<div class="relative h-56 overflow-hidden">
+<div class="absolute top-4 left-4 z-10">
+<span class="inline-flex items-center rounded-md bg-white/90 dark:bg-black/80 px-2 py-1 text-xs font-bold text-red-600 backdrop-blur-sm">Объявления</span>
+</div>
+<div class="h-full w-full bg-cover bg-center transition duration-500 group-hover:scale-105" data-alt="Luxury penthouse balcony view at sunset" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBmTbm8Wt2evc5c--5y3KvLsG9ovVHxHG7isjx05Xr9S2z4a_4PhkO1ACreaFuQuqjAmxb3-NjaA1kQ3yknKFGfAu9T3JDMXm6ooWztOgtd1M-kXlrtAQHjg2faOmpUXMY_6fIbSfTt_7WCDGdXBDEdytT4uEhBGY_LcqFFiR9fTPjW8nVDFZuugArf1HUpfTr5835DAh6m8yFY5KUNyMmbmhrbab3TEUcug8IiQLRzzr67h77SRz1QiEUmm9m3AfkU0lUOI_fu0_U');">
+</div>
+</div>
+<div class="flex flex-1 flex-col p-6">
+<div class="flex items-center gap-2 text-xs text-slate-500 dark:text-slate-400 mb-3">
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">calendar_today</span> 01 Мар, 2024</span>
+<span>•</span>
+<span class="flex items-center gap-1"><span class="material-symbols-outlined text-[14px]">location_on</span> Ереван, Центр</span>
+</div>
+<h3 class="text-xl font-bold leading-tight text-slate-900 dark:text-white mb-3 group-hover:text-primary transition-colors">
+                                Подборка недели: Квартиры с террасами до $200,000
+                            </h3>
+<p class="flex-1 text-sm leading-relaxed text-slate-600 dark:text-slate-300 line-clamp-3">
+                                Эксклюзивные предложения от HomeSolver. Проверенные документы, фиксированная комиссия и лучшие виды на Арарат.
+                            </p>
+<div class="mt-5 pt-4 border-t border-slate-100 dark:border-slate-700 flex items-center justify-between">
+<div class="flex items-center gap-2">
+<div class="h-8 w-8 rounded-full bg-slate-200 flex items-center justify-center text-xs font-bold text-primary bg-blue-100">HS</div>
+<span class="text-xs font-semibold text-slate-700 dark:text-slate-300">HomeSolver</span>
+</div>
+<span class="material-symbols-outlined text-slate-400 group-hover:text-primary transition-colors">arrow_forward</span>
+</div>
+</div>
+</article>
+<!-- Newsletter Card (Replacing 6th article for variety) -->
+<div class="group flex flex-col justify-center bg-primary rounded-xl overflow-hidden shadow-lg p-8 text-center relative">
+<div class="absolute top-0 right-0 p-32 bg-white/5 rounded-full blur-3xl -mr-16 -mt-16 pointer-events-none"></div>
+<div class="absolute bottom-0 left-0 p-24 bg-black/10 rounded-full blur-2xl -ml-10 -mb-10 pointer-events-none"></div>
+<div class="relative z-10 flex flex-col items-center h-full justify-center gap-6">
+<div class="size-16 rounded-full bg-white/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-3xl text-white">mail</span>
+</div>
+<div>
+<h3 class="text-2xl font-bold leading-tight text-white mb-2">
+                                    Не пропустите важное
+                                </h3>
+<p class="text-blue-100 text-sm">
+                                    Подпишитесь на еженедельную рассылку лучших предложений и новостей рынка.
+                                </p>
+</div>
+<form class="w-full flex flex-col gap-3">
+<input class="w-full rounded-lg px-4 py-3 bg-white text-slate-900 placeholder:text-slate-400 border-none focus:ring-2 focus:ring-blue-300" placeholder="Ваш email" type="email"/>
+<button class="w-full rounded-lg bg-slate-900 hover:bg-slate-800 text-white font-bold py-3 transition shadow-lg" type="button">Подписаться</button>
+</form>
+<p class="text-xs text-blue-200">Никакого спама, только полезная информация.</p>
+</div>
+</div>
+</div>
+<!-- Pagination -->
+<div class="mt-12 flex justify-center">
+<nav class="flex items-center gap-2">
+<button class="flex size-10 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 disabled:opacity-50">
+<span class="material-symbols-outlined">chevron_left</span>
+</button>
+<button class="flex size-10 items-center justify-center rounded-lg bg-primary text-white font-bold shadow-md shadow-primary/20">1</button>
+<button class="flex size-10 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-primary transition-colors">2</button>
+<button class="flex size-10 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-primary transition-colors">3</button>
+<span class="text-slate-400 px-2">...</span>
+<button class="flex size-10 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-primary transition-colors">12</button>
+<button class="flex size-10 items-center justify-center rounded-lg border border-slate-200 dark:border-slate-700 text-slate-500 hover:bg-slate-100 dark:hover:bg-slate-800 hover:text-primary">
+<span class="material-symbols-outlined">chevron_right</span>
+</button>
+</nav>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="mt-10 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-background-dark py-12">
+<div class="max-w-7xl mx-auto px-4 md:px-10">
+<div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+<div class="col-span-1 md:col-span-1">
+<div class="flex items-center gap-2 mb-4 text-slate-900 dark:text-white">
+<div class="size-6 text-primary">
+<svg class="w-full h-full" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg"><path d="M39.5563 34.1455V13.8546C39.5563 15.708 36.8773 17.3437 32.7927 18.3189C30.2914 18.916 27.263 19.2655 24 19.2655C20.737 19.2655 17.7086 18.916 15.2073 18.3189C11.1227 17.3437 8.44365 15.708 8.44365 13.8546V34.1455C8.44365 35.9988 11.1227 37.6346 15.2073 38.6098C17.7086 39.2069 20.737 39.5564 24 39.5564C27.263 39.5564 30.2914 39.2069 32.7927 38.6098C36.8773 37.6346 39.5563 35.9988 39.5563 34.1455Z" fill="currentColor"></path></svg>
+</div>
+<span class="font-bold text-lg">HomeSolver</span>
+</div>
+<p class="text-sm text-slate-500 dark:text-slate-400 mb-4 leading-relaxed">
+                        Честная недвижимость в Ереване. Мы делаем рынок прозрачным для каждого.
+                    </p>
+<div class="flex gap-4">
+<a class="text-slate-400 hover:text-primary transition" href="#"><span class="material-symbols-outlined">public</span></a>
+<a class="text-slate-400 hover:text-primary transition" href="#"><span class="material-symbols-outlined">alternate_email</span></a>
+<a class="text-slate-400 hover:text-primary transition" href="#"><span class="material-symbols-outlined">send</span></a>
+</div>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white mb-4">Компания</h4>
+<ul class="flex flex-col gap-2 text-sm text-slate-600 dark:text-slate-400">
+<li><a class="hover:text-primary transition" href="#">О нас</a></li>
+<li><a class="hover:text-primary transition" href="#">Карьера</a></li>
+<li><a class="hover:text-primary transition" href="#">Контакты</a></li>
+<li><a class="hover:text-primary transition" href="#">Пресс-кит</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white mb-4">Ресурсы</h4>
+<ul class="flex flex-col gap-2 text-sm text-slate-600 dark:text-slate-400">
+<li><a class="hover:text-primary transition" href="#">Блог</a></li>
+<li><a class="hover:text-primary transition" href="#">Калькулятор ипотеки</a></li>
+<li><a class="hover:text-primary transition" href="#">Цены на рынке</a></li>
+<li><a class="hover:text-primary transition" href="#">FAQ</a></li>
+</ul>
+</div>
+<div>
+<h4 class="font-bold text-slate-900 dark:text-white mb-4">Юридическая информация</h4>
+<ul class="flex flex-col gap-2 text-sm text-slate-600 dark:text-slate-400">
+<li><a class="hover:text-primary transition" href="#">Условия использования</a></li>
+<li><a class="hover:text-primary transition" href="#">Политика конфиденциальности</a></li>
+<li><a class="hover:text-primary transition" href="#">Cookies</a></li>
+</ul>
+</div>
+</div>
+<div class="border-t border-slate-100 dark:border-slate-800 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+<p class="text-xs text-slate-400">© 2024 HomeSolver. Все права защищены.</p>
+<div class="flex items-center gap-2">
+<span class="size-2 rounded-full bg-green-500"></span>
+<span class="text-xs text-slate-500 font-medium">Система работает стабильно</span>
+</div>
+</div>
+</div>
+</footer>
+</body></html>
